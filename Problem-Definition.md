@@ -11,7 +11,7 @@ There is a need of a smart machine which can move on rope and can carry some pay
 
 [Nilay Bhandari](https://github.com/nilayb123)
 # Client
-Mr Sanjeev Kavale
+ Mr **[Sanjeev Kavale](https://github.com/sanjeevkavale)**
 
 # Users-
 Industries,Military operations.
