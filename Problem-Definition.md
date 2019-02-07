@@ -72,7 +72,7 @@ Designing a rope walking robot,which is able to carry a payload and the robot sh
 
 # Version 1.2 Problem Definition(Including Objectives And Constraints)
 
-Designing a rope walking robot,which is able to move on the rope and  carry a payload of a minimum of 250 grams and the robot should be cost effective,compact.The speed with which robot moves on the 3 meter long wire should be safe enough to carry the payload(stable)The time duration up-to which the robot can be operated in one go should be about 3 hours.The robot since it is wireless,it should have a range of operation of 3 meters. Also the deadline for completing the project should be 3 months.
+Designing a rope walking robot,which will be able to move on the rope and carry a payload, minimum of 250 grams and the robot should be cost effective,compact.The speed with which robot moves on the 3 meter long wire should be safe enough to carry the payload(stable)The time duration up-to which the robot can be operated in one go should be about 3 hours.The robot since it is wireless,it should have a range of operation of 10 meters. Also the deadline for completing the project should be 3 months.
 
 # Functions
 
