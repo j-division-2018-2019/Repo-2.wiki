@@ -6,7 +6,7 @@ By Team No 2 of Section-J (Even semester),Under the Guidance of  **Mr Sanjeev Ka
 
 2)Team: Batch no :**J-2**
 
-3)Client: Mr **Sanjeev Kavale**
+3)Client: Mr **[Sanjeev Kavale](https://github.com/sanjeevkavale)**
 
 **Team members**
 
