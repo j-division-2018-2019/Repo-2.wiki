@@ -3,14 +3,13 @@
 There is a need of a smart machine which can move on rope and can carry some payload.
 
 # Designers
-Madhu S Muttinamudi(1026)
+[Madhu S Muttinamudi](https://github.com/madhusmuttinamudi)
 
-Madhura Shanbag(1028)
+[Madhura Shanbag](https://github.com/madhurashanbhag2001)
 
-Nikhil N Akalwadi(1067)
+[Nikhil N Akalwadi](https://github.com/Nikhill07)
 
-Nilay Bhandari(1069)
-
+[Nilay Bhandari](https://github.com/nilayb123)
 # Client
 Mr Sanjeev Kavale
 
