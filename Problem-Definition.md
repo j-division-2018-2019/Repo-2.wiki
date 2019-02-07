@@ -1,8 +1,23 @@
-# Rope Walking Robot
+# Need statement
+**Rope Walking Robot**
+There is a need of a smart machine which can move on rope and can carry some payload.
+
+# Designers
+Madhu S Muttinamudi(1026)
+
+Madhura Shanbag(1028)
+
+Nikhil N Akalwadi(1067)
+
+Nilay Bhandari(1069)
+
+# Client
+Mr Sanjeev Kavale
+
 
 Sl.No|Questions|Answers|Category|
 -------|---------|---------|----------|
-1|How will be the rope walking robot be used?|It will be used to carry a payload by moving on the rope|Function|
+1|How will be the rope walking robot be used?|It will be used to carry a payload by moving on the rope|Objective|
 2|What other features do you expect from the robot?|It should notify user when no load is placed|Function|
 3|What should be the maximum payload carried by robot?|About 250 grams|Constraint|
 4|What should be the cost of the robot?|It should be Cost effective(cheap)|Objective|
@@ -12,7 +27,7 @@ Sl.No|Questions|Answers|Category|
 8|What should be time duration upto which the robot can be operated in one go |About 3 hrs|Constraint|
 9|What should be the deadline for making this machine?|x months|Constraint|
 10|If it is wireless,what should be the range of machine?|x metres|Constraint|
-
+11|How do you want to control it?|-|Function|
 # Requirement Table from Survey
 
 Observations and from Lit.Survey|Requirements|
@@ -59,7 +74,7 @@ Designing a rope walking robot,which is able to carry a payload of a minimum of 
 
 1.Robot should carry payload
 2.It should notify when no load is placed.
-3.Communication
+3.Communication with the user.
 
 
 # Version 1.3 Problem Definition(Including Objectives Constraints,And Functions)
