@@ -16,8 +16,11 @@ operation where the robot can be used to transport casualties.
 
 ![screenshot 32](https://user-images.githubusercontent.com/47129079/52404439-03c05f00-2aef-11e9-9cdc-fcfb19a58d80.png)
 
+![screenshot 29](https://user-images.githubusercontent.com/47129079/52411649-8acb0280-2b02-11e9-9be2-dfb02e95707d.png)
 
-[Video for the model](https://www.youtube.com/watch?v=pgtKwCLNf2Y)
+
+
+[Video for the model.](https://www.youtube.com/watch?v=pgtKwCLNf2Y)
 
 
 **2.Piston mechanism based rope climbing robot**
@@ -42,9 +45,9 @@ the crank to rotate it. When the crank is rotated, angular motion of the crank i
 7. Motor Clamps
 8. Thin metal rods
 
-![screenshot 6](https://user-images.githubusercontent.com/47129079/52404834-feafdf80-2aef-11e9-9236-f6f10dd7eddf.png)
+![screenshot 6](https://user-images.githubusercontent.com/47129079/52411865-22c8ec00-2b03-11e9-8798-79a928148b21.png)
 
-[Video for the model](https://www.youtube.com/watch?v=BImzhz3UmAc)
+[Video for the model.](https://www.youtube.com/watch?v=BImzhz3UmAc)
 
 
 
@@ -55,35 +58,36 @@ the crank to rotate it. When the crank is rotated, angular motion of the crank i
 ![screenshot 26](https://user-images.githubusercontent.com/47129079/52404616-72052180-2aef-11e9-824f-afc8842965b2.png)
 
 
-[Video for the model](https://www.youtube.com/watch?v=P5j619mdesM)
-
+[Video for the model.](https://www.youtube.com/watch?v=P5j619mdesM)
 
 
 **4.Rope Walking Robot using a 360 degree rotational servo motor**
 
-Components Used- Scrap pvc pipes, Bicycle spokes,360 degree rotational servo motor.
+**Components Used**- Scrap pvc pipes, Bicycle spokes,360 degree rotational servo motor.
 
  ![screenshot 22](https://user-images.githubusercontent.com/47129079/52404900-1edf9e80-2af0-11e9-8185-abb8a019b145.png)
 
-[Video for the model](https://www.youtube.com/watch?v=t71fKz9pRvA)
+[Video for the model.](https://www.youtube.com/watch?v=t71fKz9pRvA)
 
 
 
 **5.Tightrope walking Robot**
 
- ![screenshot 22](https://user-images.githubusercontent.com/47129079/52404900-1edf9e80-2af0-11e9-8185-abb8a019b145.png)
+![screenshot 12](https://user-images.githubusercontent.com/47129079/52411594-5bb49100-2b02-11e9-9590-73a7f9582737.png)
 
-[Video for the model](https://www.youtube.com/watch?v=PF0xp5LmTiU)
+[Video for the model.](https://www.youtube.com/watch?v=PF0xp5LmTiU)
 
 
 
 **6.Rope Walker Robot**
 
-![screenshot 15](https://user-images.githubusercontent.com/47129079/52404985-49c9f280-2af0-11e9-860f-5395abbdbd39.png)
+**Components**-Rectangular frame,Dcmotors,microcontroller,sensor,wheels.
 
-Components-Rectangular frame,Dc motors,microcontroller,sensor,wheels.
+![screenshot 20](https://user-images.githubusercontent.com/47129079/52411857-1f356500-2b03-11e9-90da-e8b68335e7b2.png)
 
-[Video for the model](https://www.youtube.com/watch?v=2_zgnF4Ib2Y)
+
+
+[Video for the model.](https://www.youtube.com/watch?v=2_zgnF4Ib2Y)
 
 
 # References
