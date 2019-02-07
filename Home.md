@@ -1,6 +1,6 @@
 # COURSE PROJECT ON ROPE WALKING ROBOT
 
-By Team No 2 of Section-J (Even semester),Under the Guidance of  **Mr Sanjeev Kavale**
+By [Team No 2](https://github.com/orgs/j-division-2018-2019/teams/team-2) of Section-J (Even semester),Under the Guidance of  **Mr Sanjeev Kavale**
 
 1)Need statement -**Rope walking robot.**
 
