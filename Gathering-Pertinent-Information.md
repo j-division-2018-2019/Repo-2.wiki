@@ -12,8 +12,12 @@ operation where the robot can be used to transport casualties.
 
 **1.Menagerie of rope-climbing robots.**
 
-[Video for the model](https://www.youtube.com/watch?v=pgtKwCLNf2Y)
+![screenshot 28](https://user-images.githubusercontent.com/47129079/52404135-4e8da700-2aee-11e9-9631-3537279857b4.png)
 
+![screenshot 32](https://user-images.githubusercontent.com/47129079/52404439-03c05f00-2aef-11e9-9cdc-fcfb19a58d80.png)
+
+
+[Video for the model](https://www.youtube.com/watch?v=pgtKwCLNf2Y)
 
 
 **2.Piston mechanism based rope climbing robot**
@@ -38,11 +42,18 @@ the crank to rotate it. When the crank is rotated, angular motion of the crank i
 7. Motor Clamps
 8. Thin metal rods
 
+![screenshot 6](https://user-images.githubusercontent.com/47129079/52404834-feafdf80-2aef-11e9-9236-f6f10dd7eddf.png)
+
 [Video for the model](https://www.youtube.com/watch?v=BImzhz3UmAc)
 
 
 
 **3.Biped robot walking on tight rope.**
+
+![screenshot 24](https://user-images.githubusercontent.com/47129079/52404613-6fa2c780-2aef-11e9-9f8a-1c9130e709df.png) 
+
+![screenshot 26](https://user-images.githubusercontent.com/47129079/52404616-72052180-2aef-11e9-824f-afc8842965b2.png)
+
 
 [Video for the model](https://www.youtube.com/watch?v=P5j619mdesM)
 
@@ -52,18 +63,23 @@ the crank to rotate it. When the crank is rotated, angular motion of the crank i
 
 Components Used- Scrap pvc pipes, Bicycle spokes,360 degree rotational servo motor.
 
+ ![screenshot 22](https://user-images.githubusercontent.com/47129079/52404900-1edf9e80-2af0-11e9-8185-abb8a019b145.png)
+
 [Video for the model](https://www.youtube.com/watch?v=t71fKz9pRvA)
 
 
 
 **5.Tightrope walking Robot**
 
+ ![screenshot 22](https://user-images.githubusercontent.com/47129079/52404900-1edf9e80-2af0-11e9-8185-abb8a019b145.png)
+
 [Video for the model](https://www.youtube.com/watch?v=PF0xp5LmTiU)
 
 
 
-
 **6.Rope Walker Robot**
+
+![screenshot 15](https://user-images.githubusercontent.com/47129079/52404985-49c9f280-2af0-11e9-860f-5395abbdbd39.png)
 
 Components-Rectangular frame,Dc motors,microcontroller,sensor,wheels.
 
