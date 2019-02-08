@@ -21,7 +21,7 @@ Sl. No|Questions|Answers|Category|
 -------|---------|---------|----------|
 1|How will be the rope walking robot be used?|It will be used to carry a payload by moving on the rope|Objective|
 2|What other features do you expect from the robot?|It should notify user when no load is placed|Function|
-3|What should be the maximum payload carried by robot?|About 250 grams|Constraint|
+3|What should be the minimum payload carried by robot?|About 250 grams|Constraint|
 4|What should be the cost of the robot?|It should be Cost effective(cheap)|Objective|
 5|What should be the dimensions of the robot?|Small(compact)|Objective|
 6|Should the robot be wireless(control)?|Yes |Objective|
