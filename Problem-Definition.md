@@ -76,9 +76,9 @@ Designing a rope walking robot which is able to cling on the rope and is able to
 
 # Functions
 
-1.Robot should carry payload and walk on the rope(stable).
-2.It should notify when no load is placed.
-3.The user interface of the robot should provide the real time progress of the device.
+
+1.It should notify when no load is placed.
+2.The user interface of the robot should provide the real time progress of the device.
 
 
 # Version 1.3 Problem Definition(Including Objectives Constraints,And Functions)
