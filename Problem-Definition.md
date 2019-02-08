@@ -78,6 +78,7 @@ Designing a rope walking robot which is able to cling on the rope and is able to
 
 
 1.It should notify when no load is placed.
+
 2.The user interface of the robot should provide the real time progress of the device.
 
 
