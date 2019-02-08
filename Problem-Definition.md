@@ -21,7 +21,7 @@ Sl. No|Questions|Answers|Category|
 -------|---------|---------|----------|
 1|How will be the rope walking robot be used?|It will be used to carry a payload by moving on the rope|Objective|
 2|What other features do you expect from the robot?|It should notify user when no load is placed|Function|
-3|What should be the minimum payload carried by robot?|About 250 grams|Constraint|
+3|What should be the maximum payload carried by robot?|About 250 grams|Constraint|
 4|What should be the cost of the robot?|It should be Cost effective(cheap)|Objective|
 5|What should be the dimensions of the robot?|Small(compact)|Objective|
 6|Should the robot be wireless(control)?|Yes |Objective|
@@ -36,12 +36,9 @@ Sl. No|Questions|Answers|Category|
 
 Observations and from Lit.Survey|Requirements|
 |--------------------------------|------------|
-Based on the purpose of the robot|The robot should be able to carry a payload|
-Based on the size of the machine|The robot should be compact|
-Based on the cost of the machine|The robot should be cost effective|
-Based on the payload to be carried|The robot should be able to carry a minimum of 250g|
-Based on the speed with robot moves |The robot must be safe enough to carry the load|
-Based on the nature of the machine|The robot must be wireless and automatic|
+Taking other competitive products in the market and their money into the account|The robot should be cost effective|
+Considering the information about the stability of the robot on a rope|The speed with which robot moves on the rope should be safe enough to carry the payload(stable)|
+Considering the different properties and characteristics of the rope|The rope must accordingly be chosen for the task
 
 # Pairwise Comparison Chart(PCC)
 
@@ -51,7 +48,7 @@ Goals|User Friendly|Compact|Cost Effective|Safety|Wireless|Score|
 **Compact**|0|***|0|0|1|1|
 **Cost Effective**|0|1|***|0|1|2|
 **Safety**|1|1|1|***|1|4|
-**Wireless**|0|0|0|0|***|0|
+
 
 # List Of Objectives Based On Priority
 * Safety
@@ -61,29 +58,32 @@ Goals|User Friendly|Compact|Cost Effective|Safety|Wireless|Score|
 
 # Version 1.1 Problem Definition(Including Objectives)
 
-Design a rope walking robot,which is able to carry a payload and the robot should be cost effective,compact and safe to use.
+Designing a rope walking robot,which is able to carry a payload and the robot should be cost effective,compact The speed with which robot moves on the rope should be safe enough to carry the payload(stable) and the mode of operation of the robot must be wireless.
 
 # Constraints
 
 * Robot should carry a payload, minimum of 250 grams.
 * Robot must be able to operate for about 3 hrs in one go.
 * The range of operation of the robot should be 10 meters.
+* The length of the rope should be 3 metres.
 * The deadline to complete the project is 3 months.
 
 # Version 1.2 Problem Definition(Including Objectives And Constraints)
 
-Design a rope walking robot,which will be able to move on the rope and carry a payload, minimum of 250 grams and the robot should be cost effective,compact.The speed with which robot moves on the 3 meter long wire should be safe enough to carry the payload(stable)The time duration up-to which the robot can be operated in one go should be about 3 hours.The robot since it is wireless,it should have a range of operation of 10 meters. Also the deadline for completing the project should be 3 months.
+Designing a rope walking robot which is able to cling on the rope and is able to carry payload .The robot should be cost effective,and a compact one.The speed with which robot moves on the rope should be safe enough to carry the payload(stable) The mode of operation of the robot must be wireless.The robot should carry a payload of a minimum of 250 grams on a 3 metres long rope and the time duration up-to which the robot can be operated in one go should be about 3 hours.The robot since it is wireless,it should have a range of operation of 10 meters and  the deadline for completing the project should be 3 months. 
+
+
 
 # Functions
 
-1.Robot should carry payload and walk on the rope.
+1.Robot should carry payload and walk on the rope(stable).
 2.It should notify when no load is placed.
 3.The user interface of the robot should provide the real time progress of the device.
 
 
 # Version 1.3 Problem Definition(Including Objectives Constraints,And Functions)
 
-Design a rope walking robot which is able to cling on the rope and is able to carry a payload of a minimum of 250 grams and the robot should be cost effective,compact.The speed with which robot moves on 3 meter long rope should be safe enough to carry the payload(stable) and hence the robot should notify the user when no load is placed(safety).The time duration up-to which the robot can be operated in one go should be about 3 hours.The robot since it is wireless,it should have a range of operation of 10 meters. Also,the robot should have interface such that it provides the real time  progress of the robot on the rope the deadline for completing the project should be 3 months.
+Designing a rope walking robot which is able to cling on the rope and is able to carry payload .The robot should be cost effective,and a compact one.The speed with which robot moves on the rope should be safe enough to carry the payload(stable) The mode of operation of the robot must be wireless.The robot should carry a payload of a minimum of 250 grams on a 3 metres long rope and the time duration up-to which the robot can be operated in one go should be about 3 hours.The robot since it is wireless,it should have a range of operation of 10 meters and  the deadline for completing the project should be 3 months. The robot should notify the user when no load is placed. Also,the robot should have interface such that it provides the real time  progress of the robot on the rope.
 
 
 
