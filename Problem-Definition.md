@@ -77,7 +77,7 @@ Designing a rope walking robot,which will be able to move on the rope and carry 
 # Functions
 
 1.Robot should carry payload and walk on the rope.
-2.It should notify when load is misplaced.
+2.It should notify when no load is placed.
 3.The user interface of the robot should provide the real time progress of the device.
 
 
