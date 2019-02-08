@@ -84,7 +84,7 @@ Designing a rope walking robot which is able to cling on the rope and is able to
 
 # Version 1.3 Problem Definition(Including Objectives Constraints,And Functions)
 
-Designing a rope walking robot which is able to cling on the rope and is able to carry payload .The robot should be cost effective,and a compact one.The speed with which robot moves on the rope should be safe enough to carry the payload(stable) The mode of operation of the robot must be wireless.The robot should carry a payload of a minimum of 250 grams on a 3 metres long rope and the time duration up-to which the robot can be operated in one go should be about 3 hours.The robot since it is wireless,it should have a range of operation of 10 meters and  the deadline for completing the project should be 3 months. The robot should notify the user when no load is placed. Also,the robot should have interface such that it provides the real time  progress of the robot on the rope.
+Designing a rope walking robot which is able to cling on the rope and is able to carry payload .The robot should be cost effective,and a compact one.The speed with which robot moves on the rope should be safe enough to carry the payload(stable) The mode of operation of the robot must be wireless.The robot should carry a payload of a minimum of 250 grams on a 3 metres long rope and the time duration up-to which the robot can be operated in one go should be about 3 hours.The robot since it is wireless,it should have a range of operation of 10 meters and  the deadline for completing the project should be 3 months. The robot should notify the user when no load is placed or if the payload is misplaced. Also,the robot should have interface such that it provides the real time  progress of the robot on the rope.
 
 
 
