@@ -1,6 +1,6 @@
-##  Need Statement-Rope Walking Robot.
+##  Need Statement--Rope Walking Robot.
 
-### User interactions
+## User Interactions
 
 User actions|System Behavior|
 ------------|---------------|
@@ -8,5 +8,19 @@ User inputs to turn the system on|System gets turned on|
 User Attaches the payload|It Accepts the payload|
 |                        |Stores the payload|
 |                        |Starts taking the payload to the destination|
-|                        |(If no load is place)It notifies the user|
-|User inputs for tracking the path|It also shows the real time progress of the machine|
+|                        |(If no load is place) It notifies the user|
+|User inputs for tracking the path|It shows the Real time progress of the machine|
+
+## Function Tree
+![screenshot 79](https://user-images.githubusercontent.com/47129079/52963582-322f1b80-33c6-11e9-9a99-20c70a75b11c.png)
+
+
+## Black Box Representation
+![screenshot 75](https://user-images.githubusercontent.com/47129079/52962974-9e108480-33c4-11e9-9a39-f1a1573fe182.png)
+
+## Glass Box Representation
+![screenshot 76](https://user-images.githubusercontent.com/47129079/52964185-be8e0e00-33c7-11e9-8ee5-2d86faef558e.png)
+
+## Morphological Chart
+![whatsapp image 2019-02-18 at 9 55 45 pm](https://user-images.githubusercontent.com/47129079/52964856-6ce68300-33c9-11e9-8767-6a280afdba85.jpeg)
+![whatsapp image 2019-02-18 at 9 55 45 pm 1](https://user-images.githubusercontent.com/47129079/52964852-6a842900-33c9-11e9-86b1-4a0e33272fca.jpeg)
