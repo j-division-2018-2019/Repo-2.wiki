@@ -11,12 +11,13 @@ User Attaches the payload|It Accepts the payload|
 |                        |(If no load is place) It notifies the user|
 |User inputs for tracking the path|It shows the Real time progress of the machine|
 
-## Function Tree
-![screenshot 79](https://user-images.githubusercontent.com/47129079/52963582-322f1b80-33c6-11e9-9a99-20c70a75b11c.png)
 
 
 ## Black Box Representation
 ![screenshot 75](https://user-images.githubusercontent.com/47129079/52962974-9e108480-33c4-11e9-9a39-f1a1573fe182.png)
+
+## Function Tree
+![screenshot 79](https://user-images.githubusercontent.com/47129079/52963582-322f1b80-33c6-11e9-9a99-20c70a75b11c.png)
 
 ## Glass Box Representation
 ![screenshot 76](https://user-images.githubusercontent.com/47129079/52964185-be8e0e00-33c7-11e9-8ee5-2d86faef558e.png)
