@@ -11,6 +11,12 @@ User Attaches the payload|It Accepts the payload|
 |                        |(If no load is place) It notifies the user|
 |User inputs for tracking the path|It shows the Real time progress of the machine|
 
+## Main functions of the system
+1.Carrying the payload.
+
+2.Notify the user if no load is present.
+
+3.To Show the real time progress of the Robot.
 
 
 ## Black Box Representation
