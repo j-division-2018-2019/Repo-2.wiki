@@ -14,7 +14,9 @@
 
 User actions|System Behavior|
 ------------|---------------|
-User inputs to turn the system on|System gets turned on|
+User inputs to turn the system on|System accepts the input|
+||It verifys the input|
+||The system gets activated|
 User Attaches the payload|It Accepts the payload|
 |                        |Stores the payload|
 |                        |Starts taking the payload to the destination|
@@ -24,10 +26,13 @@ User Attaches the payload|It Accepts the payload|
 
 
 ## Function Tree
-![screenshot 79](https://user-images.githubusercontent.com/47129079/52963582-322f1b80-33c6-11e9-9a99-20c70a75b11c.png)
+
+![screenshot 83](https://user-images.githubusercontent.com/47129079/53026258-8f8ba100-3488-11e9-9c1b-2719c6917a28.png)
+
 
 ## Glass Box Representation
-![screenshot 81](https://user-images.githubusercontent.com/47129079/52989198-57547600-3428-11e9-9660-96af6774b38b.png)
+
+![screenshot 84](https://user-images.githubusercontent.com/47129079/53026264-90bcce00-3488-11e9-8a76-26baa04efb22.png)
 
 
 ## Morphological Chart
