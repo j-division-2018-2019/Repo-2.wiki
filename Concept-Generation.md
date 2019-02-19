@@ -1,7 +1,7 @@
 ##  Need Statement--Rope Walking Robot.
 
 ## Black Box Representation
-![screenshot 75](https://user-images.githubusercontent.com/47129079/52962974-9e108480-33c4-11e9-9a39-f1a1573fe182.png)
+![52962974-9e108480-33c4-11e9-9a39-f1a1573fe182](https://user-images.githubusercontent.com/42973197/52989194-558ab280-3428-11e9-8a16-0315e66e98db.png)
 
 ## Main functions of the system
 1.Carrying the payload.
