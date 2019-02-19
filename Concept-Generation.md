@@ -27,7 +27,8 @@ User Attaches the payload|It Accepts the payload|
 ![screenshot 79](https://user-images.githubusercontent.com/47129079/52963582-322f1b80-33c6-11e9-9a99-20c70a75b11c.png)
 
 ## Glass Box Representation
-![screenshot 76](https://user-images.githubusercontent.com/47129079/52964185-be8e0e00-33c7-11e9-8ee5-2d86faef558e.png)
+![screenshot 81](https://user-images.githubusercontent.com/47129079/52989198-57547600-3428-11e9-9660-96af6774b38b.png)
+
 
 ## Morphological Chart
 ![whatsapp image 2019-02-18 at 9 55 45 pm](https://user-images.githubusercontent.com/47129079/52964856-6ce68300-33c9-11e9-8767-6a280afdba85.jpeg)
