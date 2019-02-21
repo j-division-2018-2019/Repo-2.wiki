@@ -14,10 +14,10 @@
 Objectives  |Weightage|
 ------------|---------|
 Safety|9|
-User Friendly|9|
-Cost Effective|9|
-Compact|9|
-Wireless|9|
+User Friendly|7|
+Cost Effective|4|
+Compact|3|
+Wireless|2|
 
 
 
