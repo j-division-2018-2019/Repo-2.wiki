@@ -19,12 +19,10 @@ Cost Effective|9|
 Compact|9|
 Wireless|9|
 
-# PUGH Chart
 
-Objectives|Weightage|DesignIdea 1|DesignIdea 2|DesignIdea 3|DesignIdea 4|
-----------|---------|------------|------------|------------|------------|
-Safety|9|+|+|0|Datum|
-Safety|9|+|+|0|Datum|
-Safety|9|+|+|0|Datum|
+
+
+
+
 
 
