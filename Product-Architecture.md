@@ -96,7 +96,7 @@ table|sub-system-01|sub-system-03|
 Energy Interaction|No|No|
 Data Interaction|Yes|No|
 Material Interaction|No|No|
-Spatial Interaction|No|No|
+Spatial Interaction|No|Yes|
 
 
 Explanation:
@@ -112,13 +112,14 @@ Between User interaction unit and payload handling unit and transportation unit 
 table|sub-system-01|sub-system-02|
 -----|-------------|-------------|
 Energy Interaction|No|No|
-Data Interaction|Yes|Yes|
+Data Interaction|Yes|No|
 Material Interaction|No|No|
-Spatial Interaction|No|No|
+Spatial Interaction|No|Yes|
 
 
 Explanation:
 Between User interaction unit and payload handling unit and transportation unit we observe:
 1.	Data flows (i.e., corresponding output which is the real time tracking info) from transportation unit to user interaction unit.
-2.	Data flows (i.e., output of payload sensing) from transportation unit to payload handling unit.
+2.	Both the units are interconnected and hence spatial interaction is observed.
+
 
