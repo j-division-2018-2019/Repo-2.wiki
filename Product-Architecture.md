@@ -60,9 +60,10 @@ Design Idea No|Objective|Score Given|Justification|
 # Functional tree Vs Component hierarchy
 ## Functional tree
 ![screenshot 87](https://user-images.githubusercontent.com/47129079/53478286-77291100-3a9c-11e9-80a3-4b723739bd67.png)
+
 ## Component Hierarchy
 
-![screenshot 90](https://user-images.githubusercontent.com/47129079/53478280-72fcf380-3a9c-11e9-8294-663fb2c50ef5.png)
+![screenshot 92](https://user-images.githubusercontent.com/47129079/53483217-09361700-3aa7-11e9-845b-44877a1038c8.png)
 
 
 
@@ -102,7 +103,8 @@ Spatial Interaction|No|Yes|
 Explanation:
 Between User interaction unit and payload handling unit and transportation unit we observe:
 1.	Data flows (i.e., output of payload carriage) from payload handling unit to user interaction unit.
-2.	Both the units are interconnected and hence spatial interaction is observed.
+2.	Both the transportation unit and payload interaction units are interconnected and hence spatial interaction is observed.
+
 
 
 
@@ -120,6 +122,6 @@ Spatial Interaction|No|Yes|
 Explanation:
 Between User interaction unit and payload handling unit and transportation unit we observe:
 1.	Data flows (i.e., corresponding output which is the real time tracking info) from transportation unit to user interaction unit.
-2.	Both the units are interconnected and hence spatial interaction is observed.
+2.	Both the transportation unit and payload interaction units are interconnected and hence spatial interaction is observed.
 
 
