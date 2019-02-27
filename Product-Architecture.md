@@ -63,8 +63,65 @@ Design Idea No|Objective|Score Given|Justification|
 
 
 
+## Identified list of Subsystems:
+Sl. No | Subsystem name |
+-------|----------------|
+1.|User Interaction Unit|
+2.|Payload Handling Unit|
+3.|transportation Unit |
 
 
 
 
+
+
+
+## System Interaction details table
+# SUB-SYSTEM-01
+
+table|sub-system-02|sub-system-03|
+-----|-------------|-------------|
+Energy Interaction|No|No|
+Data Interaction|Yes|Yes|
+Material Interaction|No|No|
+Spatial Interaction|No|No|
+
+Explanation:
+Between User interaction unit and payload handling unit and transportation unit we observe:
+1.	Data flows (i.e., user inputs for load detection) from user interaction unit to payload handling unit.
+2.	Data flows (i.e., inputs given by the user for locomotion) from user interaction unit to transportation unit.
+
+
+# SUB-SYSTEM-02
+
+table|sub-system-01|sub-system-03|
+-----|-------------|-------------|
+Energy Interaction|No|No|
+Data Interaction|Yes|No|
+Material Interaction|No|No|
+Spatial Interaction|No|No|
+
+
+Explanation:
+Between User interaction unit and payload handling unit and transportation unit we observe:
+1.	Data flows (i.e., output of payload carriage) from payload handling unit to user interaction unit.
+2.	Both the units are interconnected and hence spatial interaction is observed.
+
+
+
+# SUB-SYSTEM-03
+
+
+table|sub-system-01|sub-system-02|
+-----|-------------|-------------|
+Energy Interaction|No|No|
+Data Interaction|Yes|Yes|
+Material Interaction|No|No|
+Spatial Interaction|No|No|
+
+
+Explanation:
+Between User interaction unit and payload handling unit and transportation unit we observe:
+1.	Data flows (i.e., corresponding output which is the real time tracking info) from transportation unit to user interaction unit.
+2.	Data flows (i.e., output of payload sensing) from transportation unit to payload handling unit.
 
