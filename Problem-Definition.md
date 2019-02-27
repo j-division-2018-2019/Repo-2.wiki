@@ -46,7 +46,7 @@ Goals|User Friendly|Compact|Cost Effective|Safety|Wireless|Score|
 **Compact**|0|***|0|0|1|1|
 **Cost Effective**|0|1|***|0|1|2|
 **Safety**|1|1|1|***|1|4|
-
+**Wireless**|0|0|0|0|***|0|
 
 # List Of Objectives Based On Priority
 * Safety
