@@ -49,7 +49,7 @@ Design Idea No|Objective|Score Given|Justification|
 ||Safety|0|The mechanism involved in design idea 3 and the wheel mechanism on the rope in datum are equally safe|
 ||User Friendly|0|Both the devices require similar amount of effort to mount robot on the rope|
 |3|Cost Effective|_|The cost to build design idea 3 is higher than the cost required to build the datum|
-||Compact|-|Both the design ideas nearly have the same dimensions|
+||Compact|0|Both the design ideas nearly have the same dimensions|
 ||Wireless|0|As It has the same radio module which also used in  datum|
 
 ## **Selected Design**
