@@ -1,0 +1,55 @@
+# Need Statement-Rope Walking Robot
+
+## Below are the Identified and Prioritized objectives for Rope Walking Bot.
+  1.Safety
+
+  2.User friendly
+
+  3.Cost Effective
+
+  4.Compact
+
+  5.Wireless
+
+Objectives  |Weightage|
+------------|---------|
+Safety|9|
+User Friendly|7|
+Cost Effective|4|
+Compact|3|
+Wireless|2|
+
+## PUGH CHART
+
+Objectives|Weightage|DesignIdea 1|DesignIdea 2|DesignIdea 3|DesignIdea 4|
+----------|---------|------------|------------|------------|------------|
+Safety|9|+|+|0|Datum|
+Userfriendly|7|-|0|0|Datum|
+Cost Effective|4|--|0|-|Datum|
+Compact|3|--|0|0|Datum|
+Wireless|2|0|0|0|Datum
++Score||9|9|0|0|
+-Score||-21|0|-4|0|
+Total||-12|9|-4|0|
+
+## The Best Concept Design selected is Design-2
+
+Design Idea No|Objective|Score Given|Justification|
+--------------|---------|-----------|-------------|
+||Safety|+|As the worm mechanism involved in design idea 1 is more safer than the wheel mechanism on the rope of datum |
+||User Friendly|-|To place the design idea 1 on the rope  is more tedious and time consuming than the datum|
+|1|Cost Effective|--|The components required in design idea 1 are expensive than the corresponding  components in datum|
+||Compact|-|Design idea 1 is considerably bigger than datum|
+||Wireless|0|It has the same radio module which is also used in datum|
+||Safety|+|As the scissor mechanism involved in design idea 2 is more safer than the wheel mechanism on rope of datum |
+||User Friendly|0|Both the devices require similar amount of effort to mount robot on the rope|
+|2|Cost Effective|0|The cost to build design idea 2 is very close to the cost required to build the datum|
+||Compact|0|Both the design ideas nearly have the same dimensions|
+||Wireless|0|As It has the same radio module which is also used in datum|
+||Safety|0|The mechanism involved in design idea 3 and the wheel mechanism on the rope in datum are equally safe|
+||User Friendly|0|Both the devices require similar amount of effort to mount robot on the rope|
+|3|Cost Effective|_|The cost to build design idea 3 is higher than the cost required to build the datum|
+||Compact|0|Both the design ideas nearly have the same dimensions|
+||Wireless|0|As It has the same radio module which also used in  datum|
+
+
