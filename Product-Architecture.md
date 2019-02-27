@@ -54,12 +54,15 @@ Design Idea No|Objective|Score Given|Justification|
 
 ## **Selected Design**
 
+# Clustering of sub-functions and functions into subsystem in glass box
+![screenshot 88](https://user-images.githubusercontent.com/47129079/53478283-755f4d80-3a9c-11e9-937e-7eaf320d4da9.png)
 
+# Functional tree Vs Component hierarchy
+## Functional tree
+![screenshot 87](https://user-images.githubusercontent.com/47129079/53478286-77291100-3a9c-11e9-80a3-4b723739bd67.png)
+## Component Hierarchy
 
-
- 
-## Clustering of sub-functions and functions into subsystem in glass box
-
+![screenshot 90](https://user-images.githubusercontent.com/47129079/53478280-72fcf380-3a9c-11e9-8294-663fb2c50ef5.png)
 
 
 
@@ -69,12 +72,6 @@ Sl. No | Subsystem name |
 1.|User Interaction Unit|
 2.|Payload Handling Unit|
 3.|transportation Unit |
-
-
-
-
-
-
 
 ## System Interaction details table
 # SUB-SYSTEM-01
