@@ -1,15 +1,14 @@
 ## **Selected Design**
 
 # Clustering of sub-functions and functions into subsystem in glass box
-![screenshot 88](https://user-images.githubusercontent.com/47129079/53478283-755f4d80-3a9c-11e9-937e-7eaf320d4da9.png)
+![Screenshot (20)](https://user-images.githubusercontent.com/47129079/56572611-0c4c1000-65dd-11e9-8027-abce918fb54a.png)
 
 # Functional tree Vs Component hierarchy
 ## Functional tree
-![screenshot 87](https://user-images.githubusercontent.com/47129079/53478286-77291100-3a9c-11e9-80a3-4b723739bd67.png)
+![Screenshot (13)](https://user-images.githubusercontent.com/47129079/56572475-c5f6b100-65dc-11e9-927e-1c817785f802.png)
 
 ## Component Hierarchy
-
-![screenshot 93](https://user-images.githubusercontent.com/47129079/53486730-8d8c9800-3aaf-11e9-91a4-799a1ab34b2f.png)
+![Screenshot (21)](https://user-images.githubusercontent.com/47129079/56572617-0e15d380-65dd-11e9-96fc-112b229d2a5f.png)
 
 
 
@@ -17,9 +16,9 @@
 ## Identified list of Subsystems:
 Sl. No | Subsystem name |Team Member Name|
 -------|----------------|----------------|
-1.|User Interaction Unit||
-2.|Payload Handling Unit||
-3.|Transportation Unit  ||
+1.|User Interaction Unit|Nilay|
+2.|Payload Handling Unit|Madhu and Madhura|
+3.|Transportation Unit  |Nikhil|
 
 ## System Interaction details table
 # SUB-SYSTEM-01
