@@ -1,7 +1,7 @@
 ##  Need Statement--Rope Walking Robot.
 
 ## Black Box Representation
-![52962974-9e108480-33c4-11e9-9a39-f1a1573fe182](https://user-images.githubusercontent.com/42973197/52989194-558ab280-3428-11e9-8a16-0315e66e98db.png)
+![Screenshot (18)](https://user-images.githubusercontent.com/47129079/56572469-c2fbc080-65dc-11e9-9dd8-18f2ba2f5e94.png)
 
 ## Main functions of the system
 1.User Inputs
@@ -10,7 +10,6 @@
 
 3.Notify the user if no load is present.
 
-4.To Show the real time progress of the Robot.
 
 ## User Interactions
 
@@ -20,23 +19,23 @@ User places the robot on the rope||
 User input|Accept the user input|
 ||It verifys the input|
 ||The system gets activated|
-User Attaches the payload|It senses the payload|
-|                        |It picks the payload|
-|                        |Stores the payload|
-|                        |Starts taking the payload to the destination|
-|                        |(If no load is place) It notifies the user|
-|                        |It unpicks the load when destination is reached|
-|User inputs for tracking the path|It shows the Real time progress of the machine|
+|User Attaches the payload|It picks the payload|
+|                         |Stores the payload|
+|                         |Starts taking the payload to the destination|
+|                         |(If no load is place) It notifies the user|
+|                         |It unpicks the load when destination is reached|
+
 
 
 
 ## Function Tree
 
-![screenshot 87](https://user-images.githubusercontent.com/47129079/53472466-a2583400-3a8d-11e9-8cdc-fbc17615861f.png)
+![Screenshot (13)](https://user-images.githubusercontent.com/47129079/56572475-c5f6b100-65dc-11e9-927e-1c817785f802.png)
 
 ## Glass Box Representation
 
-![screenshot 89](https://user-images.githubusercontent.com/47129079/53472310-4d1c2280-3a8d-11e9-98eb-b895219d6a2e.png)
+![Screenshot (19)](https://user-images.githubusercontent.com/47129079/56572481-c8590b00-65dc-11e9-887e-7eba0e3209fb.png)
+
 
 
 
