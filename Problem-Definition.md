@@ -72,7 +72,7 @@ Designing a rope walking robot which is able to cling on the rope and is able to
 
 
 # Functions
-1.The Robot should move on the rope.
+1.The Robot should move on the rope and Carry the payload.
 
 2.The Robot should have a user interface for inputs to the machine.
 
