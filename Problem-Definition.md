@@ -27,8 +27,7 @@ Sl. No|Questions|Answers|Category|
 9|What should be the deadline for making this machine?|3 months|Constraint|
 10|If it is wireless,what should be the range of machine?|10 meters|Constraint|
 11|Do you expect a user interface for inputs to the machine|Yes and and the interface should be User friendly|Function| 
-12|Since the device is wireless,what is the user interface should include ?|The interface should show the progress of the device as it moves(user-friendly)|Function|
-13|What will be the total length of rope on which the robot will walk?|3 meters|Constraint|
+12|What will be the total length of rope on which the robot will walk?|3 meters|Constraint|
 
 # Requirement Table from Survey
 
@@ -73,16 +72,17 @@ Designing a rope walking robot which is able to cling on the rope and is able to
 
 
 # Functions
-1.There should have a user interface for inputs to the machine.
+1.The Robot should move on the rope.
 
-2.It should notify when no load is placed.
+2.The Robot should have a user interface for inputs to the machine.
 
-3.The user interface of the robot should provide the real time progress of the device.
+3.It should notify when no load is placed.
+
+
 
 # Version 1.3 Problem Definition(Including Objectives Constraints,And Functions)
 
-Designing a rope walking robot which is able to cling on the rope and is able to carry payload .The robot should be cost effective,and a compact one.The speed with which robot moves on the rope should be safe enough to carry the payload(stable) The mode of operation of the robot must be wireless.The robot should carry a payload of a minimum of 50 grams on a 3 metres long rope and the time duration up-to which the robot can be operated in one go should be about 3 hours.The robot since it is wireless,it should have a range of operation of 10 meters and  the deadline for completing the project should be 3 months. The robot should have user interface for inputs to the machine and it should be user friendly.The robot should notify the user when no load is placed . Also,the robot should have interface such that it provides the real time  progress of the robot on the rope.
-
+Designing a rope walking robot which is able to cling on the rope and is able to carry payload .The robot should be cost effective,and a compact one.The speed with which robot moves on the rope should be safe enough to carry the payload(stable) The mode of operation of the robot must be wireless.The robot should carry a payload of a minimum of 50 grams on a 3 metres long rope and the time duration up-to which the robot can be operated in one go should be about 3 hours.The robot since it is wireless,it should have a range of operation of 10 meters and  the deadline for completing the project should be 3 months. The robot should have user interface for inputs to the machine and it should be user friendly.The robot should notify the user when no load is placed.
 
 
 
