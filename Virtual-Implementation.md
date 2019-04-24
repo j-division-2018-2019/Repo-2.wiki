@@ -30,12 +30,12 @@ Sl.No|PartName|Material Of Which Part Is Made|Part Description|Required Quantity
 
 Sl.No|PartName|Material Of Which Part Is Made|Part Description|Required Quantity|Fabrication Process|
 -----|---------|-----------------------------|----------------|-----------------|-------------------|
-1|Frame Links(Head & Tail)|Acrylic Sheets|8mm *15mm *5mm|4|Laser Cutting|
-2|Frame Links(joining links)|Acrylic Sheets|160mm *15mm *5mm|4|Laser Cutting|
+1|Frame Links(Head & Tail)|Acrylic Sheets|8mm *15mm *4mm|4|Laser Cutting|
+2|Frame Links(joining links)|Acrylic Sheets|160mm *15mm *4mm|4|Laser Cutting|
 3|Nuts and Bolts|metal|M2 & M3|20 each|-|
 4|Jumper Wires|-|male to male ,female to male|20|-|
 5|Servo motors|-|MG 995|2|-|
-6|Carriage Frame|Acrylic Sheets|110mm *70mm *4mm|-|Laser Cutting|
+6|Carriage Frame|Acrylic Sheets|110mm *70mm *5mm|4|Laser Cutting|
 7|Pulleys|Acrylic Sheets|10mm*10mm|4|-|
 8|Sleeves|Plastic|4mm|4|-|
 9|Voltage Regulator|-|IC 841|1|-|
@@ -57,7 +57,7 @@ Sl.No|PartName|Material Of Which Part Is Made|Part Description|Required Quantity
 
 Sl.No|PartName|Material Of Which Part Is Made|Part Description|Required Quantity|Fabrication Process|
 -----|---------|-----------------------------|----------------|-----------------|-------------------|
-1|Claw set-up|Acrylic sheets|claw size 11 cm|1|Laser cutting|
+1|Claw set-up|Acrylic sheets|claw size 110 mm|1|Laser cutting|
 2|Servo motors|-|SG90|1|-|
 3|Jumper Wire|-|male to male,male to female|20|-|
 4|Infrared Sensor|-|-|1|-|
@@ -78,12 +78,12 @@ Sl.No|PartName|Material Of Which Part Is Made|Part Description|Required Quantity
 
 Sl.No|PartName|Material Of Which Part Is Made|Part Description|Required Quantity|Fabrication Process|
 -----|---------|-----------------------------|----------------|-----------------|-------------------|
-1|Frame Links(Head & Tail)|Acrylic Sheets|8mm *15mm *5mm|4|Laser Cutting|
-2|Frame Links(joining links)|Acrylic Sheets|160mm *15mm *5mm|4|Laser Cutting|
+1|Frame Links(Head & Tail)|Acrylic Sheets|8mm *15mm *4mm|4|Laser Cutting|
+2|Frame Links(joining links)|Acrylic Sheets|160mm *15mm *4mm|4|Laser Cutting|
 3|Nuts and Bolts|metal|M2 & M3|20 and 25 respectively|-|
 4|Jumper Wires|-|male to male ,female to male|50|-|
 5|Servo motors|-|MG 995|2|-|
-6|Carriage Frame|Acrylic Sheets|110mm *70mm *4mm|-|Laser Cutting|
+6|Carriage Frame|Acrylic Sheets|110mm *70mm *4mm|4|Laser Cutting|
 7|Pulleys|Acrylic Sheets|10mm*10mm|4|-|
 8|Sleeves|Plastic|4mm|4|-|
 9|Voltage Regulator|-|IC 841|1|-|
