@@ -1,0 +1,22 @@
+# Sub System -Payload Carrying Unit
+
+# Fabrication Plan
+
+Sl.No|Handcrafted Part|Type Of Material|Fabrication Process Detail|Time|
+-----|----------------|----------------|--------------------------|----|
+1|Claw set-up|Acrylic sheets|claw size 110 mm * 5mm(thickness),qty-2pc|30|
+
+# Interaction Aspects Of Payload Handling Unit With Other Subsystems
+
+table|User Interaction Unit|TransportationUnit|
+-----|-------------|-------------|
+Energy Interaction|No|No|
+Data Interaction|Yes|No|
+Material Interaction|No|No|
+Spatial Interaction|No|Yes|
+
+
+Explanation:
+Between User interaction unit and payload handling unit and transportation unit we observe:
+1.	Data flows (i.e., output of payload carriage) from payload handling unit to user interaction unit.
+2.	Both the transportation unit and payload interaction units are interconnected and hence spatial interaction is observed.
