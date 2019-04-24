@@ -10,9 +10,9 @@ Sl.No|Handcrafted Part|Type Of Material|Fabrication Process Detail|Time|
 4|Pulleys|Acrylic Sheets|10mm*10mm(thickness),qty-4pc|15|
 
 
-# Interaction Aspects Of Transportation Unit With Other Subsystems
+##  Interaction Aspects Of Transportation Unit With Other Subsystems
 
-table|User Interaction Unit|Payload Handling Unit|
+Table|User Interaction Unit|Payload Handling Unit|
 -----|-------------|-------------|
 Energy Interaction|No|No|
 Data Interaction|Yes|No|
