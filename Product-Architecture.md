@@ -56,8 +56,7 @@ Between User interaction unit and payload handling unit and transportation unit 
 
 # SUB-SYSTEM-03
 
-
-table|Sub-system-01|Sub-system-02|
+table|SUB-SYSTEM-01|SUB-SYSTEM-02|
 -----|-------------|-------------|
 Energy Interaction|No|No|
 Data Interaction|Yes|No|
