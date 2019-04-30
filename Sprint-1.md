@@ -10,7 +10,7 @@ Sl.No|Handcrafted Part|Type Of Material|Fabrication Process Detail|Time|
 4|Pulleys|Acrylic Sheets|10mm*10mm(thickness),qty-4pc|15|
 
 
-##  Interaction Aspects Of Transportation Unit With Other Subsystems
+# Interaction Aspects Of Transportation Unit With Other Subsystems
 
 Table|User Interaction Unit|Payload Handling Unit|
 -----|-------------|-------------|
@@ -25,3 +25,6 @@ Between User interaction unit and payload handling unit and transportation unit 
 1.	Data flows (i.e., corresponding output which is the real time tracking info) from transportation unit to user interaction unit.
 2.	Both the transportation unit and payload interaction units are interconnected and hence spatial interaction is observed.
 
+# Building Phase Subsystem Image
+
+![WhatsApp Image 2019-04-30 at 10 09 59 AM](https://user-images.githubusercontent.com/47129079/56941184-7bbb8580-6b30-11e9-9ac1-cd2e00473689.jpeg)
