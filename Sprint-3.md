@@ -20,3 +20,7 @@ Explanation:
 Between User interaction unit and payload handling unit and transportation unit we observe:
 1.	Data flows (i.e., user inputs for load detection) from user interaction unit to payload handling unit.
 2.	Data flows (i.e., inputs given by the user for locomotion) from user interaction unit to transportation unit.
+
+# User Input System Image
+
+![WhatsApp Image 2019-05-06 at 8 47 40 PM](https://user-images.githubusercontent.com/47129079/57235680-0cb6c300-7041-11e9-90c8-4836b658179c.jpeg)
