@@ -48,6 +48,10 @@ Sl.No|PartName|Material Of Which Part Is Made|Part Description|Required Quantity
 
 ![Screenshot (25)](https://user-images.githubusercontent.com/47129079/56596856-f3f4e900-660e-11e9-878d-dacf9e6cb51d.png)
 
+## 3D MODEL PICTURE
+
+![WhatsApp Image 2019-05-07 at 1 18 14 PM](https://user-images.githubusercontent.com/47129079/57285280-8053e100-70d0-11e9-9bdf-9414db932f04.jpeg)
+
 
 
 # Sub System 3-Payload Handling Unit
