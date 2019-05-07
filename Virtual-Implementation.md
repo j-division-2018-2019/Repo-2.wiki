@@ -15,14 +15,14 @@ Sl.No|PartName|Material Of Which Part Is Made|Part Description|Required Quantity
 
 ## Circuit Diagram
 
-![User Interface Unit](https://user-images.githubusercontent.com/47129079/56596793-d3c52a00-660e-11e9-9d02-c0f46114ca48.png)
 
+![User Interface Unit](https://user-images.githubusercontent.com/47129079/57289695-75ea1500-70d9-11e9-92dc-b2dac093642b.png)
 
 
 ## Flow Chart
 
+![Screenshot (39)](https://user-images.githubusercontent.com/47129079/57289554-39b6b480-70d9-11e9-9cf7-27416382af17.png)
 
-![Screenshot (31)](https://user-images.githubusercontent.com/47129079/56596837-eccddb00-660e-11e9-8ba1-60b9498c68a8.png)
 
 # Sub System 2-Transportation Unit
 
@@ -39,14 +39,14 @@ Sl.No|PartName|Material Of Which Part Is Made|Part Description|Required Quantity
 7|Pulleys|Acrylic Sheets|10mm*10mm|4|-|
 8|Sleeves|Plastic|4mm|4|-|
 9|Voltage Regulator|-|IC 841|1|-|
-
+10|Servo motors|-|SG90|2|-|
 ## Circuit Diagram
 
 ![Transportation Unit](https://user-images.githubusercontent.com/47129079/56596804-da53a180-660e-11e9-8031-a170e34456f0.png)
 
 ## Flow Chart
 
-![Screenshot (25)](https://user-images.githubusercontent.com/47129079/56596856-f3f4e900-660e-11e9-878d-dacf9e6cb51d.png)
+![Screenshot (37)](https://user-images.githubusercontent.com/47129079/57288769-c2ccec00-70d7-11e9-8d95-cbbc5895c2f2.png)
 
 ## 3D MODEL PICTURE
 
@@ -62,17 +62,15 @@ Sl.No|PartName|Material Of Which Part Is Made|Part Description|Required Quantity
 Sl.No|PartName|Material Of Which Part Is Made|Part Description|Required Quantity|Fabrication Process|
 -----|---------|-----------------------------|----------------|-----------------|-------------------|
 1|Claw set-up|Acrylic sheets|claw size 110 mm|1|Laser cutting|
-2|Servo motors|-|SG90|1|-|
-3|Jumper Wire|-|male to male,male to female|20|-|
-4|Infrared Sensor|-|-|1|-|
-5|Nuts and bolts|metal|M3|15|-|
+2|Jumper Wire|-|male to male,male to female|20|-|
+3|Infrared Sensor|-|-|1|-|
+4|Nuts and bolts|metal|M3|15|-|
 
 ## Circuit Diagram
 
-![Payload Handling Unit](https://user-images.githubusercontent.com/47129079/56596806-dc1d6500-660e-11e9-8cac-504a4095837f.png)
+![Payload Carrying Unit](https://user-images.githubusercontent.com/47129079/57288728-aa5cd180-70d7-11e9-8345-51520f88d8ee.png)
 
 ## Flow Chart
 
-![Screenshot (27)](https://user-images.githubusercontent.com/47129079/56596863-f6574300-660e-11e9-8593-404564835edc.png)
-
+![Screenshot (36)](https://user-images.githubusercontent.com/47129079/57288768-c2345580-70d7-11e9-9cd8-e08d09f0bfb6.png)
 
