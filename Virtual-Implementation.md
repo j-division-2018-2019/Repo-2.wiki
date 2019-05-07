@@ -61,7 +61,7 @@ Sl.No|PartName|Material Of Which Part Is Made|Part Description|Required Quantity
 
 Sl.No|PartName|Material Of Which Part Is Made|Part Description|Required Quantity|Fabrication Process|
 -----|---------|-----------------------------|----------------|-----------------|-------------------|
-1|Claw set-up|Acrylic sheets|claw size 110 mm|1|Laser cutting|
+1|Claw set-up|Foam Sheets|claw size 110 mm|2|Laser cutting|
 2|Jumper Wire|-|male to male,male to female|20|-|
 3|Infrared Sensor|-|-|1|-|
 4|Nuts and bolts|metal|M3|15|-|
@@ -70,7 +70,11 @@ Sl.No|PartName|Material Of Which Part Is Made|Part Description|Required Quantity
 
 ![Payload Carrying Unit](https://user-images.githubusercontent.com/47129079/57288728-aa5cd180-70d7-11e9-8345-51520f88d8ee.png)
 
+
 ## Flow Chart
 
 ![Screenshot (36)](https://user-images.githubusercontent.com/47129079/57288768-c2345580-70d7-11e9-9cd8-e08d09f0bfb6.png)
 
+## 3D MODEL PICTURE
+
+![Screenshot (41)](https://user-images.githubusercontent.com/47129079/57294055-0fb6bf80-70e4-11e9-8767-2b5ceb730010.png)
