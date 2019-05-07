@@ -18,18 +18,19 @@ Sl.No|PartName|Material Of Which Part Is Made|Part Description|Required Quantity
 12|Bluetooth Module|-|HC05|1|-|
 13|PCB|-|-|1|-|
 14|Claw set-up|Acrylic sheets|claw size 11 cm|1|Laser cutting|
-15|Servo motors|-|SG90|1|-|
+15|Servo motors|-|SG90|2|-|
 16|Infrared Sensor|-|-|1|-|
 
 
 
 ## Circuit Diagram
 
-![Circuit](https://user-images.githubusercontent.com/47129079/56596819-e2abdc80-660e-11e9-8736-f74c24d757e1.png)
+![Circuit](https://user-images.githubusercontent.com/47129079/57288721-a630b400-70d7-11e9-8526-029ed0323e85.png)
 
 ## Flowchart
 
-![Screenshot (28)](https://user-images.githubusercontent.com/47129079/56596866-f6efd980-660e-11e9-83ee-6e568e3810d3.png)
+![Screenshot (38)](https://user-images.githubusercontent.com/47129079/57288770-c3658280-70d7-11e9-9182-f1e1fc8aa7c2.png)
 
+## Picture of The 3D Model
 
-
+![WhatsApp Image 2019-05-07 at 1 17 26 PM](https://user-images.githubusercontent.com/47129079/57289005-35d66280-70d8-11e9-8796-d0e8cf3b54a9.jpeg)
