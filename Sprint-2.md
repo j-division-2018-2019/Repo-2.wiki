@@ -20,3 +20,7 @@ Explanation:
 Between User interaction unit and payload handling unit and transportation unit we observe:
 1.	Data flows (i.e., output of payload carriage) from payload handling unit to user interaction unit.
 2.	Both the transportation unit and payload interaction units are interconnected and hence spatial interaction is observed.
+
+## Picture Of the Payload Carrying Unit
+
+![WhatsApp Image 2019-05-07 at 1 23 14 PM](https://user-images.githubusercontent.com/47129079/57285293-877aef00-70d0-11e9-83ae-ebf00026417d.jpeg)
