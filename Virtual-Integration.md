@@ -17,7 +17,7 @@ Sl.No|PartName|Material Of Which Part Is Made|Part Description|Required Quantity
 11|Micro Controller|-|Arduino Mega 2560|1|-|
 12|Bluetooth Module|-|HC05|1|-|
 13|PCB|-|-|1|-|
-14|Claw set-up|Acrylic sheets|claw size 11 cm|1|Laser cutting|
+14|Claw set-up|Foam sheets|claw size 11 cm|2|Laser cutting|
 15|Servo motors|-|SG90|2|-|
 16|Infrared Sensor|-|-|1|-|
 
